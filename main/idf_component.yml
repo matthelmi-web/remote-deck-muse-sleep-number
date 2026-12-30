@@ -1,0 +1,7 @@
+dependencies:
+  idf: ">=5.5"
+  espressif/cjson: "~1.7"
+  lvgl/lvgl: "9.5.0"
+  espressif/esp_codec_dev: "~1.5"
+  espressif/esp_lvgl_adapter: "0.6.4"
+  waveshare/esp32_s3_touch_amoled_2_16: "^2.0.1"
