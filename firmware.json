@@ -1,0 +1,27 @@
+{
+  "board": "Waveshare ESP32-S3-Touch-AMOLED-2.16",
+  "target": "esp32s3",
+  "flash_size_mb": 16,
+  "psram_mb": 8,
+  "esp_idf": "v6.0.3",
+  "muse_sdk_revision": "71246d01aa4c1290273d78946af3cca5c65efc35",
+  "slot_size": 4194304,
+  "images": [
+    {
+      "slot": "ota_0",
+      "offset": "0x20000",
+      "version": "1.0.0+g71246d01.tts8",
+      "file": "muse-gadget.bin",
+      "bytes": 2560000,
+      "sha256": "7d4d178a8d9f3572b409a6736c4ba8c083c705653af28ceca0bcfae966cea99a"
+    },
+    {
+      "slot": "ota_1",
+      "offset": "0x420000",
+      "version": "ag-codex-remote-1.4.2",
+      "file": "remote-deck.bin",
+      "bytes": 1773568,
+      "sha256": "3811a2e447ac3e6b1794893ab0f6613efcc0795c9f08f91eac8a75399793b34d"
+    }
+  ]
+}
