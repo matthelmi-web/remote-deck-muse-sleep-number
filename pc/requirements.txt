@@ -1,0 +1,4 @@
+edge-tts==7.4.2
+cryptography>=46,<49
+aiohttp>=3.10,<4
+pyserial>=3.5,<4
